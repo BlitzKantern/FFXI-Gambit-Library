@@ -117,7 +117,15 @@ function preview(){
   const [lv,value]=x.split(':'),[name,end]=value.split('~');
   return {min:parseInt(lv),max:Number(end||75),name,added:lv.startsWith('+')};
  }).sort((a,b)=>a.min-b.min);
- const unique=all.filter((r,i)=>all.findIndex(a=>a.name===r.name&&a.min===r.min&&a.max===r.max)===i);
+ // The single native self-buff rule checks individual learned spells at cast time.
+ if(sub.value==='RDM'){
+  for(const [min,name] of [[46,'BLINK'],[66,'PHALANX'],[68,'STONESKIN']]){
+   if(main.value==='WHM'&&name!=='PHALANX')continue;
+   all.push({min,name,max:75,added:true});
+  }
+  all.sort((a,b)=>a.min-b.min);
+ }
+ const unique=all.filter((r,i)=>!(r.added&&r.name==='BUFFS_1792')&&all.findIndex(a=>a.name===r.name&&a.min===r.min&&a.max===r.max)===i);
  unique.forEach(r=>chip('plan',r,l));
  const supported=unique.filter(r=>r.added),active=supported.filter(r=>r.min<=l&&l<=r.max),next=supported.find(r=>r.min>l);
  active.forEach(r=>chip('now',r,l));
