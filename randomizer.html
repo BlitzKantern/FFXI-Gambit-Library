@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Random Subjobs — XI Forever Gambit Library v1.0.1</title>
+<title>Random Subjobs — XI Forever Gambit Library v1.0.2</title>
 <style>
 
 :root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--inset:#0e1726;--border:#2d3c50;--text:#ecf1f8;--muted:#aebdd0;--accent:#80bdfc;--gold:#f2c781;--green:#a9e1bc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1240px;margin:auto;padding:32px 24px 64px}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.035em;margin:10px 0}h2{font-size:1.3rem;letter-spacing:-.02em}h3{font-size:1.05rem;line-height:1.35}p{margin-top:8px}a{color:var(--accent)}.eyebrow,.minor{font-size:.76rem;text-transform:uppercase;letter-spacing:.095em;font-weight:750;color:var(--muted)}header{background:linear-gradient(135deg,#1c3048,#151f30 70%);border:1px solid var(--border);padding:28px;border-radius:14px}.meta{color:var(--muted)}.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.stat{background:#0b122099;border:1px solid var(--border);border-radius:8px;padding:10px 16px;min-width:100px}.stat strong{display:block;font-size:1.4rem}.small,.stat span{font-size:.83rem;color:var(--muted)}.warning{border:1px solid #8c693d;background:#322819;color:#ffe3b1;padding:14px 18px;border-radius:8px;margin:18px 0}.guide{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:20px;margin:16px 0}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.guide ol{padding-left:22px;margin:8px 0}.guide li{margin:4px 0}nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 14px}nav a{font-size:.85rem;text-decoration:none;background:var(--panel);padding:7px 12px;border:1px solid var(--border);border-radius:6px}.filters{display:flex;gap:12px;align-items:end;flex-wrap:wrap;padding:16px;background:var(--panel);border:1px solid var(--border);border-radius:10px}.filters label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:4px}.search{flex:2 1 240px}.filter{flex:1 1 140px}input,select,button{font:inherit;color:var(--text);border:1px solid var(--border);border-radius:6px;background:var(--inset);padding:8px 11px}input,select{width:100%}button{cursor:pointer;font-size:.86rem;font-weight:650}button:hover,nav a:hover{border-color:var(--accent)}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.primary{background:#234d78;border-color:#4e83b7;color:white}.section-heading{display:flex;align-items:baseline;justify-content:space-between;margin:30px 0 12px;border-bottom:1px solid var(--border);padding-bottom:9px}.section-heading span{font-size:.82rem;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}.profile{display:flex;flex-direction:column;min-width:0;background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px;scroll-margin-top:14px}.card-top{display:flex;gap:12px;align-items:center}.job{width:49px;height:46px;display:grid;place-items:center;background:#243953;border:1px solid #3e5776;border-radius:8px;font-weight:800;letter-spacing:.04em;color:#c9e3ff;flex-shrink:0}.tags{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0}.tags:empty{display:none}.tag{font-size:.68rem;font-weight:750;letter-spacing:.045em;padding:3px 7px;border-radius:4px;background:#25354a;color:#c7dcf7}.tag.new{background:#244031;color:var(--green)}.tag.experimental{background:#48351e;color:var(--gold)}.description{margin:10px 0 14px}.ws{background:var(--inset);border:1px solid var(--border);border-left:3px solid #5088bd;border-radius:6px;padding:12px;margin-bottom:12px}.ws p{margin-top:6px}.order{font-weight:650;color:#d6e9ff;line-height:1.65}.no-ws{border-left-color:#5c6d83}.notice{font-size:.83rem;color:var(--gold);margin:0 0 12px}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.status{font-size:.8rem;color:var(--green);min-height:1.4em;margin-top:4px}.code{border-top:1px solid var(--border);padding-top:8px}.code summary{cursor:pointer;font-size:.83rem;color:var(--muted)}textarea{display:block;width:100%;height:100px;resize:vertical;background:var(--inset);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:8px;margin-top:8px;font:12px/1.5 monospace;overflow-wrap:anywhere}footer{margin-top:30px;border-top:1px solid var(--border);padding-top:14px;color:var(--muted);font-size:.83rem}[hidden]{display:none!important}@media(max-width:720px){main{padding:18px 12px 40px}header{padding:20px}.cards,.guide-grid{grid-template-columns:1fr}.filters{gap:8px}.profile{padding:14px}}@media print{body{background:white;color:black}.profile,.guide,header,.ws{background:white;color:black;border-color:#aaa}.order,.minor,.small,.meta,.notice{color:#333}.actions,.filters,nav,.code,.status{display:none}.cards{display:block}.profile{break-inside:avoid;margin:8px 0}}
@@ -25,9 +25,6 @@ h1{margin:6px 0}.stats{margin:0}.stat{min-width:96px}.library-links{margin-top:1
 .lookup .guide{margin:0;min-width:0}.pick{display:grid;gap:12px;margin-top:14px}
 .pick label{font-size:.85rem;color:var(--muted);font-weight:600}.pick select{display:block;margin-top:4px;color:var(--text);font-weight:400}
 .pick label,.pick select{min-width:0}.pick select{font-size:1rem}
-.examples{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
-.examples a{font-size:.8rem;text-decoration:none;background:var(--inset);border:1px solid var(--border);padding:4px 8px;border-radius:5px}
-.examples a:hover{border-color:var(--accent)}
 #match{min-width:0;display:flex;flex-direction:column}#match>*{flex:1}#match .profile{border-color:#41648a}
 #match .card-top h3{font-size:1.34rem}#match .tags{margin-top:9px}
 .support b{color:#b8dcff}.support{margin-top:12px}.description{margin-top:5px}
@@ -40,14 +37,14 @@ h1{margin:6px 0}.stats{margin:0}.stat{min-width:96px}.library-links{margin-top:1
 .group{scroll-margin-top:12px}.main-note{color:var(--muted)}.back-search{display:block;text-align:center;margin-top:18px}
 [hidden]{display:none!important}
 @media(max-width:760px){.lookup{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:1fr 1fr;gap:8px}.pick select{padding:8px 4px}
-header{padding:15px}.lookup .guide{padding:14px}.stats{width:100%}.stat{flex:1;padding:6px 10px}.stat strong{font-size:1.1rem}.examples{display:none}.library-links{gap:8px 12px}.warning{font-size:.88rem}.filters{padding:12px}}
+header{padding:15px}.lookup .guide{padding:14px}.stats{width:100%}.stat{flex:1;padding:6px 10px}.stat strong{font-size:1.1rem}.library-links{gap:8px 12px}.warning{font-size:.88rem}.filters{padding:12px}}
 @media(max-width:510px){.stat{min-width:0;padding:5px 7px}.stat span{font-size:.76rem}.lookup h2{font-size:1.08rem}.pick{margin-top:8px}.lookup .small{margin-top:6px}.profile .actions button{padding:8px}.filters button{padding:7px 10px}}
 @media print{.lookup,.results,.library-links,.back-search,.pair-link{display:none}.warning{color:#52350c;background:white}}
 </style></head><body><main>
 <header id="top"><div><div class="eyebrow">XI Forever Offline · Gambit Library</div>
-<h1>Random Subjobs <span>v1.0.1</span></h1>
+<h1>Random Subjobs <span>v1.0.2</span></h1>
 <p class="meta">Randomizer · Squadmates and supported bots · Levels 1–75</p>
-<div class="library-links"><a href="https://blitzkantern.github.io/FFXI-Gambit-Library/">← Main library</a><a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/releases/download/randomizer-v1.0.1/Randomizer.html">Download Randomizer HTML</a></div></div>
+<div class="library-links"><a href="https://blitzkantern.github.io/FFXI-Gambit-Library/">← Main library</a><a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/releases/download/randomizer-v1.0.2/Randomizer.html">Download Randomizer HTML</a></div></div>
 <div class="stats"><div class="stat"><strong>252</strong><span>Profiles</span></div><div class="stat"><strong>18</strong><span>Main jobs</span></div><div class="stat"><strong>3,512</strong><span>Saved rules</span></div></div></header>
 <aside class="warning"><span><strong>Many profiles are UNTESTED in gameplay.</strong> Tell us what went wrong and we’ll try to fix it.</span><a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/issues/new">Report an issue ↗</a></aside>
 <div id="quick" class="lookup" hidden>
@@ -55,7 +52,6 @@ header{padding:15px}.lookup .guide{padding:14px}.stats{width:100%}.stat{flex:1;p
 <p class="small">Choose the jobs you rolled. One import covers all levels.</p>
 <div class="pick"><label for="mainJob">Main job<select id="mainJob"></select></label>
 <label for="subJob">Subjob<select id="subJob"></select></label></div>
-<div class="examples"><a href="#WHM-RDM">WHM/RDM</a><a href="#RDM-BLM">RDM/BLM</a><a href="#BLM-SMN">BLM/SMN</a><a href="#SAM-DRG">SAM/DRG</a></div>
 <p><a href="#browse">Search all 252 profiles ↓</a></p>
 <p class="small" id="mainNote"></p></div>
 <div id="match" aria-live="polite" aria-label="Selected profile"></div>
@@ -2639,7 +2635,7 @@ header{padding:15px}.lookup .guide{padding:14px}.stats{width:100%}.stat{flex:1;p
 <a class="back-search" href="#browse">Back to search ↑</a>
 <footer><h2>Gameplay feedback</h2>
 <p>When <a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/issues/new">reporting a problem</a>, include both jobs, effective levels, weapon, game and addon versions, and what happened. Rule status helps. Omit private logs and character details.</p>
-<p class="small"><a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/releases/tag/randomizer-v1.0.1">Randomizer v1.0.1</a> · XI Forever Offline 0.5.9 · Gambits 0.4.70</p></footer>
+<p class="small"><a href="https://github.com/BlitzKantern/FFXI-Gambit-Library/releases/tag/randomizer-v1.0.2">Randomizer v1.0.2</a> · XI Forever Offline 0.5.9 · Gambits 0.4.70</p></footer>
 </main><script>
 const jobs={"WAR":"Warrior","MNK":"Monk","WHM":"White Mage","BLM":"Black Mage","RDM":"Red Mage","THF":"Thief","PLD":"Paladin","DRK":"Dark Knight","BST":"Beastmaster","BRD":"Bard","RNG":"Ranger","SAM":"Samurai","NIN":"Ninja","DRG":"Dragoon","SMN":"Summoner","BLU":"Blue Mage","COR":"Corsair","PUP":"Puppetmaster"};
 // Static cards are the only source of import codes for both controls.
